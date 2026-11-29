@@ -25,6 +25,8 @@ Negócios de infoproduto, lançamento digital ou e-commerce de alto volume não 
 ## Páginas
 
 - [Página inicial](https://odanielguedes.com.br/): apresentação, dores do público, Método MOTOR, depoimentos, FAQ e formulário de diagnóstico gratuito.
+- [Política de Privacidade](https://odanielguedes.com.br/politica-de-privacidade/): como os dados pessoais são tratados, conforme a LGPD.
+- [Termos de Uso](https://odanielguedes.com.br/termos-de-uso/): regras de uso do site e condições do diagnóstico gratuito.
 
 ## Perguntas frequentes
 
